@@ -1,0 +1,20 @@
+{
+  "name": "worldnews",
+  "version": "1.0.0",
+  "description": "Realtime global news aggregator — live world news by category, newest first.",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "rss-parser": "^3.13.0",
+    "undici": "^6.27.0"
+  },
+  "license": "MIT"
+}

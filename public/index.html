@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>🌍 World News — Live</title>
+    <meta name="description" content="Realtime global news by category. Know it first." />
+    <link rel="stylesheet" href="/style.css" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌍</text></svg>"
+    />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand">
+        <span class="globe">🌍</span>
+        <div>
+          <h1>World News</h1>
+          <span class="tagline">Live, every second — know it first</span>
+        </div>
+      </div>
+      <div class="status">
+        <span class="live-dot"></span>
+        <span id="liveLabel">LIVE</span>
+        <span id="updatedAt" class="updated"></span>
+      </div>
+    </header>
+
+    <div class="ticker" id="ticker" aria-hidden="true">
+      <div class="ticker-track" id="tickerTrack"></div>
+    </div>
+
+    <div class="controls">
+      <div class="tabs" id="tabs"></div>
+      <input
+        type="search"
+        id="search"
+        placeholder="Search the world…"
+        autocomplete="off"
+      />
+    </div>
+
+    <main id="feed" class="feed"></main>
+
+    <div id="empty" class="empty hidden">
+      <p>No stories yet. The feed is loading the latest from around the globe…</p>
+    </div>
+
+    <footer class="footer">
+      <span id="count"></span>
+      <span>Aggregated from public RSS feeds (BBC · The Guardian · Al Jazeera · NPR). Auto-refreshing.</span>
+    </footer>
+
+    <script src="/app.js"></script>
+  </body>
+</html>
